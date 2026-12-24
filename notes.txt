@@ -1,0 +1,1 @@
+c:\Users\hp\AppData\Local\Programs\Python\Python313\python.exe c:/Users/hp/OneDrive/Desktop/PYTHON_PROJECT/Fake_Heading_Generator/fake_headline_generator.py
